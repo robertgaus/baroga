@@ -3,116 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontakt | baroga.org</title>
+  <title>kontakt</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
+    html, body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 24px;
-    }
-
-    .card {
+      padding: 0;
       width: 100%;
-      max-width: 420px;
-      text-align: center;
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.10);
-      border-radius: 24px;
-      padding: 28px 20px;
-      backdrop-filter: blur(8px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      height: 100%;
+      overflow: hidden;
+      background: #fff;
     }
 
-    .logo {
-      width: 88px;
-      height: 88px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 34px;
-      margin: 0 auto 18px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: 28px;
-      line-height: 1.2;
-    }
-
-    p {
-      margin: 0 0 24px;
-      color: rgba(255,255,255,0.82);
-      font-size: 15px;
-      line-height: 1.5;
-    }
-
-    .links {
-      display: grid;
-      gap: 14px;
-    }
-
-    .btn {
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
       display: block;
-      width: 100%;
-      text-decoration: none;
-      color: #111827;
-      background: #ffffff;
-      padding: 15px 18px;
-      border-radius: 14px;
-      font-weight: 700;
-      font-size: 16px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.96;
-    }
-
-    .btn.secondary {
-      background: transparent;
-      color: #ffffff;
-      border: 1px solid rgba(255,255,255,0.22);
-    }
-
-    .footer {
-      margin-top: 22px;
-      font-size: 12px;
-      color: rgba(255,255,255,0.55);
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="logo">K</div>
-    <h1>Kontakt</h1>
-    <p>Откройте контактную страницу или вернитесь на главную.</p>
-
-    <div class="links">
-      <a class="btn" href="https://robertgaus.taplink.bio" target="_blank" rel="noopener noreferrer">
-        Открыть контакты
-      </a>
-
-      <a class="btn secondary" href="/">
-        Назад на главную
-      </a>
-    </div>
-
-    <div class="footer">
-      baroga.org/kontakt
-    </div>
-  </main>
+  <iframe
+    src="https://robertgaus.taplink.bio"
+    allow="fullscreen"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
 </body>
 </html>
