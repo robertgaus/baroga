@@ -4,57 +4,124 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Größen & Messanleitung | BAROGA</title>
+<title>Messanleitung | BAROGA</title>
 
 <style>
+:root {
+  --bg: #e5e0d7;
+  --text: #59421f;
+  --line: #a38e70;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  background: #e5e0d7;
-  color: #59421f;
+  background: var(--bg);
+  color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 17px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.65;
 }
 
 .container {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 25px 20px;
+  max-width: 720px;
+  margin: auto;
+  padding: 28px 22px 40px;
+}
+
+.brand {
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 6px;
+  margin-bottom: 12px;
 }
 
 h1 {
-  font-size: 26px;
-  text-align: center;
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 6vw, 36px);
   font-weight: normal;
-  margin-bottom: 25px;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0 0 14px;
 }
 
-h2 {
-  font-size: 19px;
-  margin-top: 30px;
-  margin-bottom: 8px;
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 20px;
 }
 
-img {
+.diagram {
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 8px;
+  filter: brightness(1.06);
+  mix-blend-mode: multiply;
+  margin: 10px 0 24px;
+}
+
+section {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.abbr {
+  font-size: 12px;
+  letter-spacing: 1px;
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  border-radius: 3px;
+  white-space: nowrap;
 }
 
 p {
-  margin-top: 0;
+  margin: 0;
+}
+
+.note {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+  font-size: 14px;
+  text-align: center;
 }
 
 .back {
   display: block;
+  background: var(--text);
+  color: var(--bg);
   text-align: center;
-  border: 1px solid #59421f;
-  border-radius: 8px;
-  padding: 12px;
-  margin-top: 35px;
-  color: #59421f;
+  padding: 14px;
   text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 28px;
+  opacity: 0.7;
 }
 </style>
 </head>
@@ -62,55 +129,84 @@ p {
 <body>
 <main class="container">
 
+<div class="brand">BAROGA</div>
+
 <h1>Größen &amp; Messanleitung</h1>
 
-<a href="vermessung.jpg">
-  <img src="vermessung.jpg"
-       alt="Messanleitung für Kleidung, Schuhe und Gürtel">
-</a>
-
-<h2>Oberbekleidung (AA)</h2>
-<p>
-Nehmen Sie ein gut passendes Kleidungsstück,
-zum Beispiel ein T-Shirt, einen Pullover oder
-eine Jacke. Legen Sie es flach hin und messen
-Sie die Breite unter den Achseln (AA)
-von links nach rechts.
-Bitte messen Sie nicht direkt am Körper.
+<p class="subtitle">
+Die richtige Größe beginnt mit dem richtigen Maß.
 </p>
 
-<h2>Hosen (BW / HL)</h2>
-<p>
-Legen Sie eine gut sitzende Hose flach hin.
-Messen Sie die Bundweite (BW) am oberen Rand
-von links nach rechts. Zusätzlich messen Sie
-die Gesamtlänge (HL) vom Bund bis zum Saum.
-Bitte messen Sie nicht direkt am Körper.
-</p>
+<img class="diagram"
+     src="vermessung.jpg"
+     alt="Messanleitung für Kleidung, Schuhe und Gürtel">
 
-<h2>Schuhe (ESL)</h2>
-<p>
-Entnehmen Sie die Einlegesohle eines gut
-passenden Schuhs und messen Sie deren
-Gesamtlänge (ESL) von der Ferse bis zur Spitze.
-</p>
+<section>
+  <div class="heading">
+    <h2>Oberbekleidung</h2>
+    <span class="abbr">AA</span>
+  </div>
+  <p>
+    Legen Sie ein gut passendes T-Shirt,
+    einen Pullover oder eine Jacke flach hin.
+    Messen Sie die Breite unter den Achseln
+    von links nach rechts.
+  </p>
+</section>
 
-<h2>Gürtel (GL)</h2>
-<p>
-Legen Sie einen gut passenden Gürtel flach hin.
-Messen Sie vom Ansatz des Schnallendorns
-bis zu dem Gürtelloch, das Sie normalerweise
-verwenden.
-</p>
+<section>
+  <div class="heading">
+    <h2>Hosen</h2>
+    <span class="abbr">BW / HL</span>
+  </div>
+  <p>
+    Legen Sie eine gut sitzende Hose flach hin.
+    Messen Sie die Bundweite (BW) am oberen
+    Rand von links nach rechts sowie die
+    Gesamtlänge (HL) vom Bund bis zum Saum.
+  </p>
+</section>
 
-<p>
-Bitte geben Sie alle Maße in Zentimetern (cm) an.
-</p>
+<section>
+  <div class="heading">
+    <h2>Schuhe</h2>
+    <span class="abbr">ESL</span>
+  </div>
+  <p>
+    Entnehmen Sie die Einlegesohle eines gut
+    passenden Schuhs und messen Sie deren
+    Gesamtlänge von der Ferse bis zur Spitze.
+  </p>
+</section>
 
-<a class="back" href="https://baroga.org/"
+<section>
+  <div class="heading">
+    <h2>Gürtel</h2>
+    <span class="abbr">GL</span>
+  </div>
+  <p>
+    Legen Sie einen gut passenden Gürtel
+    flach hin. Messen Sie vom Ansatz des
+    Schnallendorns bis zu dem Gürtelloch,
+    das Sie normalerweise verwenden.
+  </p>
+</section>
+
+<div class="note">
+  <strong>Bitte beachten Sie:</strong><br>
+  Geben Sie alle Maße in Zentimetern an.
+  Bitte messen Sie nicht direkt am Körper.
+</div>
+
+<a class="back"
+   href="https://baroga.org/"
    target="_top">
-  Zurück zur Startseite
+  &#8592; Zurück zur Startseite
 </a>
+
+<footer>
+BAROGA &middot; BESCHAFFUNGSAGENTUR
+</footer>
 
 </main>
 </body>
