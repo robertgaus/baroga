@@ -7,6 +7,8 @@
 
 <title>Beschaffungsagentur für große Marken zu kleinen Preisen</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
 
 <style>
@@ -17,6 +19,7 @@
   --muted: #746249;
   --surface: #f5f0e9;
   --line: #c5b9a7;
+  --facebook-bg: #ded4c5;
 }
 
 * {
@@ -117,22 +120,94 @@ a:focus-visible {
   flex: none;
 }
 
-/* Facebook Gruppe */
+/* Facebook Community */
 
-.facebook-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 44px;
-  margin: -8px 0 20px;
-  font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.facebook-card {
+  position: relative;
+  margin: 26px 0;
+  padding: 24px 18px 20px;
+  background: var(--facebook-bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  text-align: center;
 }
 
-.facebook-link .icon {
-  width: 18px;
-  height: 18px;
+.facebook-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.5;
+}
+
+.facebook-card h2 {
+  font-family: 'Russo One', Arial, sans-serif;
+  font-size: clamp(19px, 5vw, 28px);
+  line-height: 1.35;
+  margin: 0 0 12px;
+}
+
+.facebook-card p {
+  max-width: 490px;
+  margin: 0 auto 20px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.facebook-button {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 8px;
+  min-height: 49px;
+  padding: 11px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition:
+    background-color .18s ease,
+    color .18s ease;
+}
+
+.facebook-button .icon {
+  width: 22px;
+  height: 22px;
+  color: var(--accent);
+}
+
+.facebook-button .facebook-arrow {
+  width: 19px;
+  height: 19px;
+  justify-self: end;
+}
+
+@media (hover: hover) {
+
+  .facebook-button:hover {
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  .facebook-button:hover .icon {
+    color: #ffffff;
+  }
+
+}
+
+.facebook-button:active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.facebook-button:active .icon {
+  color: #ffffff;
 }
 
 /* Trennlinie */
@@ -357,6 +432,22 @@ a:focus-visible {
     padding-right: 12px;
   }
 
+  .facebook-card {
+    padding: 20px 12px 16px;
+  }
+
+  .facebook-button {
+    font-size: 13px;
+    padding-left: 9px;
+    padding-right: 9px;
+    gap: 5px;
+  }
+
+  .facebook-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
   .contact-links {
     gap: 5px;
   }
@@ -384,6 +475,25 @@ a:focus-visible {
 
   main {
     padding: 0 24px 36px;
+  }
+
+  .facebook-card {
+    padding: 30px 28px 26px;
+  }
+
+  .facebook-label {
+    font-size: 11px;
+  }
+
+  .facebook-card p {
+    font-size: 15px;
+  }
+
+  .facebook-button {
+    max-width: 440px;
+    margin: auto;
+    font-size: 16px;
+    min-height: 54px;
   }
 
   .service-grid {
@@ -478,31 +588,60 @@ Beschaffungsprozess, von der Produktsuche
 termingerechten Lieferung.
 </p>
 
-<p>
-In unserer Facebook-Gruppe erhalten Sie
-außerdem Einblicke in Produkte, die wir
-für Sie organisieren können:
-</p>
+<!-- Facebook Community -->
 
-<a class="facebook-link"
-   href="https://facebook.com/groups/585279626911911/">
+<div class="facebook-card">
 
-  Facebook-Gruppe besuchen
+  <span class="facebook-label">
+    UNSERE FACEBOOK-COMMUNITY
+  </span>
 
-  <svg class="icon"
-       viewBox="0 0 24 24"
-       fill="none"
-       stroke="currentColor"
-       stroke-width="1.6"
-       stroke-linecap="round"
-       stroke-linejoin="round"
-       aria-hidden="true">
+  <h2>
+    Große Marken. Kleine Preise.
+  </h2>
 
-    <path d="M7 17 17 7M7 7h10v10"/>
+  <p>
+    Entdecken Sie interessante Produkte,
+    angesagte Marken und vielfältige
+    Beschaffungsmöglichkeiten in unserer
+    Facebook-Gruppe.
+  </p>
 
-  </svg>
+  <a class="facebook-button"
+     href="https://facebook.com/groups/585279626911911/"
+     aria-label="Jetzt unsere Facebook-Gruppe entdecken">
 
-</a>
+    <svg class="icon"
+         viewBox="0 0 24 24"
+         fill="currentColor"
+         aria-hidden="true">
+
+      <path d="M14 21v-8h2.8l.5-3.3H14V7.6
+      c0-1 .3-1.6 1.7-1.6h1.8V3.1
+      c-.4-.1-1.4-.2-2.6-.2
+      -2.8 0-4.7 1.7-4.7 4.8
+      v2H7V13h3.2v8Z"/>
+
+    </svg>
+
+    <span>Jetzt Gruppe entdecken</span>
+
+    <svg class="icon facebook-arrow"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.7"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+      <path d="M3 12h17m-7-7 7 7-7 7"/>
+
+    </svg>
+
+  </a>
+
+</div>
 
 <p>
 Wir sind ausschließlich als Beschaffungsdienstleister
