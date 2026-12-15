@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Q&A | BAROGA</title>
+
+<style>
+:root {
+  --bg: #e5e0d7;
+  --text: #59421f;
+  --line: #a38e70;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.container {
+  max-width: 720px;
+  margin: auto;
+  padding: 28px 22px 40px;
+}
+
+.brand {
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 6px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 8vw, 42px);
+  font-weight: normal;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0 0 14px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+  margin: 0 0 35px;
+}
+
+details {
+  border-top: 1px solid var(--line);
+}
+
+details:last-of-type {
+  border-bottom: 1px solid var(--line);
+}
+
+summary {
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: normal;
+  line-height: 1.4;
+  padding: 22px 36px 22px 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::marker {
+  content: "";
+}
+
+summary::after {
+  content: "+";
+  position: absolute;
+  right: 3px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: normal;
+  color: var(--text);
+}
+
+details[open] summary::after {
+  content: "−";
+}
+
+summary:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+.answer {
+  padding: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.answer p {
+  margin: 0 0 15px;
+}
+
+.answer p:last-child {
+  margin-bottom: 0;
+}
+
+h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: normal;
+  margin: 24px 0 10px;
+}
+
+.quality {
+  border-left: 2px solid var(--line);
+  padding-left: 14px;
+  margin-top: 20px;
+}
+
+.back {
+  display: block;
+  background: var(--text);
+  color: var(--bg);
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+footer {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 28px;
+  opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<div class="brand">BAROGA</div>
+
+<h1>Q &amp; A</h1>
+
+<p class="subtitle">
+Häufig gestellte Fragen und allgemeine
+Informationen zur Beschaffung
+</p>
+
+<details name="qa">
+<summary>
+Wie läuft der Beschaffungsprozess ab?
+</summary>
+<div class="answer">
+<p>
+Sie senden uns ein Foto, einen Screenshot oder
+ein Referenzbild des gewünschten Produkts.
+Wir übernehmen die Recherche und melden uns
+mit einem Angebot. Standardmäßig nennen wir
+den Preis für die Q+++ Qualitätsstufe,
+die wir auch empfehlen. Wenn Ihnen dieses
+zusagt, beauftragen Sie uns mit der Beschaffung.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Wann und wie erfolgt die Bezahlung?
+</summary>
+<div class="answer">
+<p>
+Nach Auftragserteilung und Annahme unseres
+Angebots wird gemäß unseren Geschäftsbedingungen
+eine Beschaffungsgebühr in Höhe von
+<strong>20 % des Produktpreises</strong> fällig.
+Diese ist vorab per PayPal zu begleichen.
+Der Restbetrag wird nach erfolgreicher
+Qualitätskontrolle und vor dem Versand
+per Banküberweisung bezahlt.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Wie lange beträgt die Lieferzeit?
+</summary>
+<div class="answer">
+<p>
+Die Lieferzeit beträgt in der Regel
+<strong>15 bis 20 Werktage</strong>.
+Werktage sind dabei die regulären Arbeitstage
+von Montag bis Freitag. Wochenenden sowie
+gesetzliche Feiertage sind nicht eingeschlossen.
+Der genannte Zeitraum umfasst sowohl die
+Beschaffung der Ware als auch den Transport
+nach Deutschland.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Gibt es eine Qualitätskontrolle?
+</summary>
+<div class="answer">
+<p>
+Ja. Nach Ankunft der Ware in Deutschland
+führen wir eine Qualitätskontrolle durch.
+Anschließend erhalten Sie ein Bestätigungsvideo,
+damit Sie die Qualität der Ware vor dem
+Versand einsehen können.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Wie lange dauert der Versand nach Zahlung
+des Restbetrags?
+</summary>
+<div class="answer">
+<p>
+Nach Zahlungseingang wird die Ware umgehend
+versendet und trifft in der Regel innerhalb
+von <strong>2 bis 3 Werktagen</strong>
+bei Ihnen ein.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Kann ich mir in meiner Stadt in einem
+Markenstore oder Kaufhaus etwas aussuchen
+und Ihnen Fotos schicken?
+</summary>
+<div class="answer">
+<p>
+Ja, selbstverständlich. Wenn es in Ihrer Stadt
+größere Markenstores oder Kaufhäuser gibt,
+können Sie dort Artikel auswählen und uns
+Fotos zusenden. Das gilt für Accessoires,
+Bekleidung und Schuhe. Anschließend prüfen wir,
+ob und in welcher Form wir den gewünschten
+Artikel für Sie beschaffen können.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Was ist, wenn es bei mir keine passenden
+Geschäfte gibt?
+</summary>
+<div class="answer">
+<p>
+In diesem Fall genügt ein Screenshot oder
+ein Foto des gewünschten Artikels von der
+offiziellen Website der jeweiligen Marke,
+zum Beispiel von Moncler, Canada Goose,
+Louis Vuitton oder anderen. Damit können
+wir direkt mit der Recherche beginnen.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Gibt es einen festen Katalog, ein eigenes
+Sortiment oder ein Warenlager?
+</summary>
+<div class="answer">
+<p>
+Nein. Wir arbeiten ohne Warenlager und ohne
+festes Sortiment. Alle Produkte werden
+individuell und ausschließlich auf Anfrage
+unserer Kunden beschafft, direkt aus der
+jeweiligen Produktion. Dadurch sind wir sehr
+flexibel und können auf eine außergewöhnlich
+große Auswahl zugreifen.
+</p>
+
+<p>
+Unsere Tätigkeit beschränkt sich auf die
+Produktsuche und Beschaffung im Kundenauftrag.
+Dabei handeln wir als Kommissionär gemäß
+§§ 383 ff. HGB. Die Ware wird in unserem Namen,
+jedoch auf Rechnung und Risiko des Kunden
+erworben. Wir treten nicht als Verkäufer
+der Ware auf.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Welche Qualitätsstufen sind vorhanden?
+</summary>
+<div class="answer">
+<p>
+Wir können ausschließlich die Qualitätsstufen
+<strong>Q++ und Q+++</strong> beschaffen.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Wo liegt der Unterschied zwischen Q++ und Q+++?
+</summary>
+<div class="answer">
+<p>
+Beide Varianten unterscheiden sich hinsichtlich
+Verarbeitung, Materialeinsatz und Authentizität
+und sind dementsprechend in unterschiedlichen
+Preissegmenten angesiedelt.
+</p>
+
+<div class="quality">
+<h3>Hochwertige Ausführung (Q++)</h3>
+
+<p>
+Diese Qualitätsstufe steht für Duplikate
+in gehobener, hochwertiger Ausführung,
+die in spezialisierten Fabriken produziert
+werden. Im Unterschied zu einfachen,
+schnell gefertigten Fälschungen wird hier
+deutlich mehr Aufwand betrieben: eine
+sauberere Verarbeitung, eine bessere
+Passform und insgesamt eine wesentlich
+höhere Nähe zum Original.
+</p>
+
+<p>
+Typisch für Q++ ist eine sehr hohe
+Detailtreue. Dazu zählen zum Beispiel
+präzisere Nähte und Kanten, stimmigere
+Proportionen, hochwertigere Oberflächen
+und ein insgesamt „echteres“
+Erscheinungsbild. Kleine Abweichungen
+können je nach Produkt zwar vorkommen,
+aber das Gesamtbild liegt klar auf einem
+Niveau, das sich sichtbar von günstigen
+Kopien absetzt.
+</p>
+</div>
+
+<div class="quality">
+<h3>Exklusive Ausführung (Q+++)</h3>
+
+<p>
+Diese Qualitätsstufe orientiert sich
+optisch sehr eng am Original. Ziel ist es,
+das Produkt so detailgetreu wie möglich
+nachzubilden – von Design und Proportionen
+bis hin zu Gewicht, Haptik und Verarbeitung.
+</p>
+
+<p>
+In vielen Fällen werden qualitätsvolle,
+dem Original sehr ähnliche Materialien
+verwendet. Kleine Unterschiede können
+vorhanden sein, sind für Laien jedoch
+meist kaum erkennbar.
+</p>
+
+<p>
+Eine extrem nahe Nachbildung mit hohem
+Anspruch an Details und Gesamtwirkung.
+</p>
+</div>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Was ist Ihr Vorteil gegenüber klassischen
+Wiederverkäufern mit festem Sortiment?
+</summary>
+<div class="answer">
+<p>
+Sie sind nicht auf ein begrenztes Sortiment
+angewiesen. Sie wählen den gewünschten
+Artikel, wir übernehmen Recherche und
+Beschaffung. Persönlich, flexibel und
+qualitätsorientiert.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Gibt es die Möglichkeit, einen Rabatt oder
+Preisnachlass zu erhalten?
+</summary>
+<div class="answer">
+<p>
+Da wir als Beschaffungsdienstleister keinen
+direkten Einfluss auf die Preise haben,
+ist das gar nicht so einfach. Durch die
+Konsolidierung von Bestellungen und den
+gemeinsamen Versand können wir jedoch
+Kosten sparen. Diesen Vorteil geben wir
+direkt an Sie weiter.
+</p>
+
+<p>
+Jeden Sonntag nehmen wir Sammelbestellungen
+auf. Alle Aufträge, die an diesem Tag bei
+uns eingehen, erhalten
+<strong>5 % Rabatt</strong>.
+</p>
+</div>
+</details>
+
+<details name="qa">
+<summary>
+Kann man die Ware zurückgeben, wenn sie
+doch nicht passt oder gefällt?
+</summary>
+<div class="answer">
+<p>
+Eine Rückgabe der Ware ist ausgeschlossen.
+Gerne können wir die von Ihnen beschaffte
+Ware im Kundenauftrag in unserer Gruppe
+anbieten. Dies erfolgt ohne Provision und
+ausschließlich als Weitervermittlung.
+Den Verkaufspreis legen Sie selbst fest.
+Sobald sich ein Interessent meldet,
+setzen wir uns mit Ihnen in Verbindung
+und besprechen die Zahlungsmethoden
+sowie den Versand.
+</p>
+</div>
+</details>
+
+<a class="back"
+   href="https://baroga.org/"
+   target="_top">
+  &#8592; Zurück zur Startseite
+</a>
+
+<footer>
+BAROGA &middot; BESCHAFFUNGSAGENTUR
+</footer>
+
+</main>
+</body>
+</html>
