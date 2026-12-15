@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gaus;Robert;;;
+FN:Robert Gaus
+ORG:Beschaffungsagentur für große Marken zu kleinen Preisen
+TEL;TYPE=CELL:+4915214419224
+URL:https://www.baroga.org/
+item1.URL:https://t.me/robertgaus
+item1.X-ABLabel:Telegram
+item2.URL:https://messenger.com/t/robert.rg.gaus
+item2.X-ABLabel:Facebook Messenger
+item3.URL:https://facebook.com/groups/585279626911911/
+item3.X-ABLabel:Facebook-Gruppe
+END:VCARD
