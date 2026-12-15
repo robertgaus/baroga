@@ -7,6 +7,13 @@
 
 <title>Robert Gaus – Direkter Kontakt | Beschaffungsagentur</title>
 
+<meta name="description"
+      content="Robert Gaus – Beschaffungsagentur für große Marken zu kleinen Preisen. Direkter Kontakt über WhatsApp, Telegram und Facebook Messenger.">
+
+<meta name="theme-color" content="#e9e2da">
+
+<link rel="icon" type="image/jpeg" href="/logo.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
@@ -17,7 +24,7 @@
   --ink: #4e3713;
   --accent: #746044;
   --muted: #746249;
-  --surface: #f5f0e9;
+  --surface: #f8f4ee;
   --line: #c5b9a7;
   --website: #ded4c5;
 }
@@ -43,7 +50,7 @@ body {
 main {
   max-width: 520px;
   margin: auto;
-  padding: 18px 14px 28px;
+  padding: 18px 14px 26px;
   background-image: url('/map-original.png');
   background-repeat: no-repeat;
   background-position: center top;
@@ -53,6 +60,7 @@ main {
 a {
   color: inherit;
   text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 a:focus-visible,
@@ -69,23 +77,49 @@ summary:focus-visible {
   color: var(--accent);
 }
 
-/* Persönliche Visitenkarte */
-
-.profile-card {
-  background: rgba(245, 240, 233, .94);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 22px 18px 18px;
-  box-shadow: 0 5px 22px rgba(78, 55, 19, .05);
-}
+/* Persönlicher Kopfbereich */
 
 .hero {
   text-align: center;
-  padding: 0 0 22px;
+  padding: 4px 0 20px;
 }
 
+/* Profilfoto */
+
+.profile {
+  position: relative;
+  width: clamp(140px, 42vw, 190px);
+  aspect-ratio: 1;
+  margin: 0 auto 22px;
+}
+
+.portrait {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid var(--surface);
+  background: var(--website);
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 7px 22px rgba(78, 55, 19, .13);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* Original-Logo */
+
 .logo {
-  width: clamp(135px, 38vw, 180px);
+  position: absolute;
+  right: -12px;
+  bottom: -5px;
+  width: 48%;
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
@@ -93,41 +127,54 @@ summary:focus-visible {
   align-items: center;
   justify-content: center;
   background: #fffcf7;
-  margin: 0 auto 18px;
+  border: 3px solid var(--bg);
+  box-shadow:
+    0 3px 12px rgba(78, 55, 19, .12);
 }
 
 .logo img {
-  width: 150%;
-  max-width: none;
-  height: auto;
-  flex: none;
   display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
+
+/* Name */
 
 h1 {
   font-family: 'Russo One', Arial, sans-serif;
-  font-size: clamp(25px, 7vw, 34px);
+  font-size: clamp(26px, 7.3vw, 35px);
   font-weight: 400;
   line-height: 1.2;
-  letter-spacing: .3px;
+  letter-spacing: 1px;
   margin: 0;
 }
 
-.section-label {
-  font-family: Roboto, Arial, sans-serif;
-  color: var(--muted);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-  line-height: 1.4;
-  margin: 0 0 10px;
+.hero-line {
+  width: 54px;
+  height: 1px;
+  margin: 15px auto 0;
+  background: var(--line);
 }
 
 /* Direkter Kontakt */
 
-.contact {
-  border-top: 1px solid var(--line);
-  padding-top: 18px;
+.section-label {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  line-height: 1.4;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.contact-card {
+  background: rgba(248, 244, 238, .96);
+  border: 1px solid var(--line);
+  border-radius: 19px;
+  padding: 4px 16px;
+  box-shadow: 0 4px 16px rgba(78, 55, 19, .035);
 }
 
 .contact-links {
@@ -140,7 +187,7 @@ h1 {
   gap: 13px;
   min-height: 65px;
   padding: 10px 0;
-  border-bottom: 1px solid rgba(197, 185, 167, .65);
+  border-bottom: 1px solid rgba(197, 185, 167, .55);
 }
 
 .contact-link:last-child {
@@ -148,9 +195,9 @@ h1 {
 }
 
 .icon-box {
-  width: 43px;
-  height: 43px;
-  flex: 0 0 43px;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -174,6 +221,7 @@ h1 {
   width: 17px;
   height: 17px;
   color: var(--muted);
+  transition: transform .18s ease;
 }
 
 /* Weitere Informationen */
@@ -182,8 +230,9 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 16px;
-  margin-top: 14px;
-  padding: 4px 18px;
+  margin-top: 12px;
+  padding: 3px 16px;
+  box-shadow: 0 4px 16px rgba(78, 55, 19, .025);
 }
 
 .service-links {
@@ -193,10 +242,10 @@ h1 {
 .service-link {
   display: flex;
   align-items: center;
-  gap: 13px;
-  min-height: 54px;
+  gap: 14px;
+  min-height: 50px;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(197, 185, 167, .65);
+  border-bottom: 1px solid rgba(197, 185, 167, .55);
 }
 
 .service-link:last-child {
@@ -218,9 +267,9 @@ h1 {
   display: flex;
   align-items: center;
   gap: 13px;
-  min-height: 58px;
-  padding: 14px 18px;
-  margin-top: 14px;
+  min-height: 55px;
+  padding: 13px 16px;
+  margin-top: 12px;
   background: var(--website);
   border: 1px solid var(--line);
   border-radius: 13px;
@@ -244,7 +293,7 @@ h1 {
 /* Geschäftsbedingungen */
 
 .legal {
-  margin-top: 20px;
+  margin-top: 16px;
   border-top: 1px solid var(--line);
   font-size: 12px;
   line-height: 1.65;
@@ -253,11 +302,13 @@ h1 {
 .legal summary {
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-height: 48px;
-  padding: 14px 3px;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 13px 3px;
   cursor: pointer;
   list-style: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .legal summary::-webkit-details-marker {
@@ -265,16 +316,15 @@ h1 {
 }
 
 .legal summary span {
-  flex: 1;
-  min-width: 0;
-  font-size: 11px;
+  font-size: 10px;
+  color: var(--muted);
   font-weight: 700;
-  letter-spacing: .4px;
+  letter-spacing: .7px;
 }
 
 .legal summary .icon {
-  width: 19px;
-  height: 19px;
+  width: 17px;
+  height: 17px;
 }
 
 .legal-chevron {
@@ -311,12 +361,24 @@ h1 {
 
   .contact-link:hover,
   .service-link:hover {
-    background: rgba(222, 212, 197, .35);
+    background: rgba(222, 212, 197, .30);
     border-radius: 7px;
+  }
+
+  .contact-link:hover .link-arrow {
+    transform: translate(2px, -2px);
+  }
+
+  .service-link:hover .link-arrow {
+    transform: translateX(3px);
   }
 
   .website-link:hover {
     background: #d3c5b3;
+  }
+
+  .website-link:hover .link-arrow {
+    transform: translate(2px, -2px);
   }
 
 }
@@ -335,32 +397,34 @@ h1 {
 @media (max-width: 370px) {
 
   main {
-    padding: 12px 10px 22px;
+    padding: 12px 10px 20px;
   }
 
-  .profile-card {
-    padding: 18px 14px 14px;
+  .hero {
+    padding-bottom: 17px;
   }
 
+  .contact-card,
   .service-card {
-    padding-left: 14px;
-    padding-right: 14px;
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .contact-link {
+    gap: 10px;
+    min-height: 60px;
   }
 
   .link-text {
     font-size: 14px;
   }
 
-  .contact-link {
-    gap: 10px;
-  }
-
   .section-label {
     font-size: 9px;
   }
 
-  .legal summary span {
-    font-size: 10px;
+  .service-link {
+    min-height: 48px;
   }
 
 }
@@ -374,13 +438,14 @@ h1 {
     padding-bottom: 40px;
   }
 
-  .profile-card {
-    padding: 28px 24px 24px;
+  .hero {
+    padding-bottom: 24px;
   }
 
+  .contact-card,
   .service-card {
-    padding-left: 24px;
-    padding-right: 24px;
+    padding-left: 22px;
+    padding-right: 22px;
   }
 
   .contact-link {
@@ -391,7 +456,18 @@ h1 {
     font-size: 16px;
   }
 
+  .service-link .link-text {
+    font-size: 15px;
+  }
+
+  .website-link {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
 }
+
+/* Reduzierte Animationen */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -408,18 +484,34 @@ h1 {
 <body>
 <main>
 
-<!-- Persönliche Visitenkarte -->
-
-<div class="profile-card">
+<!-- Persönlicher Kopfbereich -->
 
 <header class="hero">
 
-  <div class="logo">
-    <img src="/logo.jpg"
-         alt="Beschaffungsagentur für große Marken zu kleinen Preisen">
+  <div class="profile">
+
+    <div class="portrait">
+
+      <img src="/robert.jpg"
+           alt="Robert Gaus"
+           width="1200"
+           height="1200"
+           fetchpriority="high">
+
+    </div>
+
+    <div class="logo">
+
+      <img src="/logo.jpg"
+           alt="Beschaffungsagentur für große Marken zu kleinen Preisen">
+
+    </div>
+
   </div>
 
   <h1>ROBERT GAUS</h1>
+
+  <div class="hero-line" aria-hidden="true"></div>
 
 </header>
 
@@ -431,6 +523,8 @@ h1 {
 <h2 class="section-label" id="kontakt">
   DIREKTER KONTAKT
 </h2>
+
+<div class="contact-card">
 
 <div class="contact-links">
 
@@ -570,9 +664,9 @@ h1 {
 
 </div>
 
-</section>
-
 </div>
+
+</section>
 
 <!-- Weitere Informationen -->
 
@@ -639,7 +733,7 @@ h1 {
 
     <rect x="9" y="2" width="6"
           height="4" rx="2"
-          fill="#f5f0e9"/>
+          fill="#f8f4ee"/>
 
     <path d="M12 11h4m-4 5h4
     M8 11h.1M8 16h.1"/>
