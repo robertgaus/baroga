@@ -30,6 +30,8 @@ body {
   max-width: 720px;
   margin: auto;
   padding: 28px 22px 40px;
+  background: var(--bg);
+  isolation: isolate;
 }
 
 .brand {
@@ -55,13 +57,20 @@ h1 {
   margin-bottom: 20px;
 }
 
+.diagram-wrap {
+  mix-blend-mode: multiply;
+  margin: 10px 0 24px;
+  background: transparent;
+}
+
 .diagram {
   width: 100%;
   height: auto;
   display: block;
-  filter: brightness(1.06);
-  mix-blend-mode: multiply;
-  margin: 10px 0 24px;
+  filter: brightness(1.08);
+  background: transparent;
+  border: none;
+  border-radius: 0;
 }
 
 section {
@@ -131,15 +140,17 @@ footer {
 
 <div class="brand">BAROGA</div>
 
-<h1>Größen &amp; Messanleitung</h1>
+<h1>Messanleitung</h1>
 
 <p class="subtitle">
 Die richtige Größe beginnt mit dem richtigen Maß.
 </p>
 
-<img class="diagram"
-     src="vermessung.jpg"
-     alt="Messanleitung für Kleidung, Schuhe und Gürtel">
+<div class="diagram-wrap">
+  <img class="diagram"
+       src="vermessung.jpg"
+       alt="Messanleitung für Kleidung, Schuhe und Gürtel">
+</div>
 
 <section>
   <div class="heading">
