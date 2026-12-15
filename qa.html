@@ -6,11 +6,16 @@
 
 <title>Q&A | BAROGA</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
+
 <style>
 :root {
   --bg: #e5e0d7;
   --text: #59421f;
   --line: #a38e70;
+  --button: #8e7d63;
 }
 
 * {
@@ -21,9 +26,9 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 16px;
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 .container {
@@ -36,23 +41,23 @@ body {
   text-align: center;
   font-size: 13px;
   letter-spacing: 6px;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(32px, 8vw, 42px);
-  font-weight: normal;
-  line-height: 1.2;
+  font-family: 'Russo One', Arial, sans-serif;
+  font-size: clamp(24px, 6vw, 32px);
+  font-weight: 400;
+  line-height: 1.3;
   text-align: center;
-  margin: 0 0 14px;
+  margin: 0 0 16px;
 }
 
 .subtitle {
   text-align: center;
-  font-size: 14px;
-  opacity: 0.8;
-  margin: 0 0 35px;
+  font-size: 15px;
+  opacity: 0.85;
+  margin: 0 0 30px;
 }
 
 details {
@@ -67,10 +72,10 @@ summary {
   position: relative;
   list-style: none;
   cursor: pointer;
-  font-family: Georgia, serif;
-  font-size: 20px;
-  font-weight: normal;
-  line-height: 1.4;
+  font-family: 'Russo One', Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
   padding: 22px 36px 22px 0;
   -webkit-tap-highlight-color: transparent;
 }
@@ -89,9 +94,9 @@ summary::after {
   right: 3px;
   top: 50%;
   transform: translateY(-50%);
-  font-family: Arial, sans-serif;
-  font-size: 25px;
-  font-weight: normal;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 400;
   color: var(--text);
 }
 
@@ -107,12 +112,12 @@ summary:focus-visible {
 .answer {
   padding: 0 0 24px;
   font-size: 16px;
-  line-height: 1.65;
+  line-height: 1.6;
   overflow-wrap: break-word;
 }
 
 .answer p {
-  margin: 0 0 15px;
+  margin: 0 0 16px;
 }
 
 .answer p:last-child {
@@ -120,28 +125,34 @@ summary:focus-visible {
 }
 
 h3 {
-  font-family: Georgia, serif;
-  font-size: 19px;
-  font-weight: normal;
-  margin: 24px 0 10px;
+  font-family: 'Russo One', Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  margin: 0 0 12px;
 }
 
 .quality {
   border-left: 2px solid var(--line);
-  padding-left: 14px;
-  margin-top: 20px;
+  padding: 4px 0 4px 15px;
+  margin-top: 24px;
 }
 
 .back {
   display: block;
-  background: var(--text);
-  color: var(--bg);
+  background: var(--button);
+  color: #ffffff;
   text-align: center;
-  padding: 14px;
+  padding: 18px 20px;
   text-decoration: none;
-  border-radius: 5px;
-  font-size: 14px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 700;
   margin-top: 30px;
+  text-transform: uppercase;
+}
+
+.back:active {
+  opacity: 0.85;
 }
 
 footer {
@@ -170,6 +181,7 @@ Informationen zur Beschaffung
 <summary>
 Wie läuft der Beschaffungsprozess ab?
 </summary>
+
 <div class="answer">
 <p>
 Sie senden uns ein Foto, einen Screenshot oder
@@ -187,6 +199,7 @@ zusagt, beauftragen Sie uns mit der Beschaffung.
 <summary>
 Wann und wie erfolgt die Bezahlung?
 </summary>
+
 <div class="answer">
 <p>
 Nach Auftragserteilung und Annahme unseres
@@ -205,6 +218,7 @@ per Banküberweisung bezahlt.
 <summary>
 Wie lange beträgt die Lieferzeit?
 </summary>
+
 <div class="answer">
 <p>
 Die Lieferzeit beträgt in der Regel
@@ -223,6 +237,7 @@ nach Deutschland.
 <summary>
 Gibt es eine Qualitätskontrolle?
 </summary>
+
 <div class="answer">
 <p>
 Ja. Nach Ankunft der Ware in Deutschland
@@ -239,6 +254,7 @@ Versand einsehen können.
 Wie lange dauert der Versand nach Zahlung
 des Restbetrags?
 </summary>
+
 <div class="answer">
 <p>
 Nach Zahlungseingang wird die Ware umgehend
@@ -255,6 +271,7 @@ Kann ich mir in meiner Stadt in einem
 Markenstore oder Kaufhaus etwas aussuchen
 und Ihnen Fotos schicken?
 </summary>
+
 <div class="answer">
 <p>
 Ja, selbstverständlich. Wenn es in Ihrer Stadt
@@ -273,6 +290,7 @@ Artikel für Sie beschaffen können.
 Was ist, wenn es bei mir keine passenden
 Geschäfte gibt?
 </summary>
+
 <div class="answer">
 <p>
 In diesem Fall genügt ein Screenshot oder
@@ -290,6 +308,7 @@ wir direkt mit der Recherche beginnen.
 Gibt es einen festen Katalog, ein eigenes
 Sortiment oder ein Warenlager?
 </summary>
+
 <div class="answer">
 <p>
 Nein. Wir arbeiten ohne Warenlager und ohne
@@ -317,6 +336,7 @@ der Ware auf.
 <summary>
 Welche Qualitätsstufen sind vorhanden?
 </summary>
+
 <div class="answer">
 <p>
 Wir können ausschließlich die Qualitätsstufen
@@ -329,6 +349,7 @@ Wir können ausschließlich die Qualitätsstufen
 <summary>
 Wo liegt der Unterschied zwischen Q++ und Q+++?
 </summary>
+
 <div class="answer">
 <p>
 Beide Varianten unterscheiden sich hinsichtlich
@@ -338,6 +359,7 @@ Preissegmenten angesiedelt.
 </p>
 
 <div class="quality">
+
 <h3>Hochwertige Ausführung (Q++)</h3>
 
 <p>
@@ -364,9 +386,11 @@ aber das Gesamtbild liegt klar auf einem
 Niveau, das sich sichtbar von günstigen
 Kopien absetzt.
 </p>
+
 </div>
 
 <div class="quality">
+
 <h3>Exklusive Ausführung (Q+++)</h3>
 
 <p>
@@ -389,6 +413,7 @@ meist kaum erkennbar.
 Eine extrem nahe Nachbildung mit hohem
 Anspruch an Details und Gesamtwirkung.
 </p>
+
 </div>
 </div>
 </details>
@@ -398,6 +423,7 @@ Anspruch an Details und Gesamtwirkung.
 Was ist Ihr Vorteil gegenüber klassischen
 Wiederverkäufern mit festem Sortiment?
 </summary>
+
 <div class="answer">
 <p>
 Sie sind nicht auf ein begrenztes Sortiment
@@ -414,6 +440,7 @@ qualitätsorientiert.
 Gibt es die Möglichkeit, einen Rabatt oder
 Preisnachlass zu erhalten?
 </summary>
+
 <div class="answer">
 <p>
 Da wir als Beschaffungsdienstleister keinen
@@ -439,6 +466,7 @@ uns eingehen, erhalten
 Kann man die Ware zurückgeben, wenn sie
 doch nicht passt oder gefällt?
 </summary>
+
 <div class="answer">
 <p>
 Eine Rückgabe der Ware ist ausgeschlossen.
