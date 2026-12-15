@@ -7,8 +7,7 @@
 
 <title>Robert Gaus – Direkter Kontakt | Beschaffungsagentur</title>
 
-<meta name="description"
-      content="Robert Gaus – Beschaffungsagentur für große Marken zu kleinen Preisen. Direkter Kontakt über WhatsApp, Telegram und Facebook Messenger.">
+<meta name="description" content="Robert Gaus – Beschaffungsagentur für große Marken zu kleinen Preisen. Direkter Kontakt über WhatsApp, Telegram und Facebook Messenger.">
 
 <meta name="theme-color" content="#e9e2da">
 
@@ -128,14 +127,18 @@ summary:focus-visible {
   justify-content: center;
   background: #fffcf7;
   border: 3px solid var(--bg);
-  box-shadow: 0 3px 12px rgba(78, 55, 19, .12);
+  box-shadow:
+    0 3px 12px rgba(78, 55, 19, .12);
 }
+
+/* Logo wie auf der Hauptseite */
 
 .logo img {
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
+  width: 150%;
+  max-width: none;
+  height: auto;
+  flex: none;
 }
 
 /* Name */
@@ -379,7 +382,6 @@ h1 {
   .website-link:hover .link-arrow {
     transform: translate(2px, -2px);
   }
-
 }
 
 .contact-link:active,
@@ -425,7 +427,6 @@ h1 {
   .service-link {
     min-height: 48px;
   }
-
 }
 
 /* Tablets und Computer */
@@ -463,19 +464,14 @@ h1 {
     padding-left: 22px;
     padding-right: 22px;
   }
-
 }
 
-/* Reduzierte Animationen */
-
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
     transition: none !important;
   }
-
 }
 </style>
 </head>
@@ -490,20 +486,16 @@ h1 {
   <div class="profile">
 
     <div class="portrait">
-
       <img src="/robert.jpg"
            alt="Robert Gaus"
            width="1200"
            height="1200"
            fetchpriority="high">
-
     </div>
 
     <div class="logo">
-
       <img src="/logo.jpg"
            alt="Beschaffungsagentur für große Marken zu kleinen Preisen">
-
     </div>
 
   </div>
@@ -516,15 +508,13 @@ h1 {
 
 <!-- Direkter Kontakt -->
 
-<section class="contact"
-         aria-labelledby="kontakt">
+<section class="contact" aria-labelledby="kontakt">
 
 <h2 class="section-label" id="kontakt">
   DIREKTER KONTAKT
 </h2>
 
 <div class="contact-card">
-
 <div class="contact-links">
 
 <!-- WhatsApp -->
@@ -662,7 +652,6 @@ h1 {
 </a>
 
 </div>
-
 </div>
 
 </section>
@@ -758,8 +747,7 @@ h1 {
 
 <!-- Messanleitung -->
 
-<a class="service-link"
-   href="/vermessung.html">
+<a class="service-link" href="/vermessung.html">
 
   <svg class="icon"
        viewBox="0 0 24 24"
