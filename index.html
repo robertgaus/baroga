@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -143,15 +144,6 @@ p {
   line-height: 1.2;
 }
 
-.pill small {
-  display: block;
-  font-size: 14px;
-  line-height: 1.3;
-  color: #ffffff;
-  opacity: 0.85;
-  margin-top: 3px;
-}
-
 .pill:active {
   filter: brightness(0.93);
 }
@@ -166,7 +158,7 @@ p {
   gap: 14px;
 }
 
-#kunden ~ .links .pill {
+.customer-links .pill {
   min-height: 67px;
   padding-top: 10px;
   padding-bottom: 10px;
@@ -265,10 +257,6 @@ p {
   .pill strong {
     font-size: 14px;
   }
-
-  .pill small {
-    font-size: 12px;
-  }
 }
 
 /* Tablets und Computer */
@@ -294,11 +282,7 @@ p {
     font-size: 17px;
   }
 
-  .pill small {
-    font-size: 15px;
-  }
-
-  #kunden ~ .links .pill {
+  .customer-links .pill {
     min-height: 72px;
   }
 }
@@ -489,9 +473,7 @@ unkompliziert über diese Wege:
 
 <hr class="rule">
 
-<section aria-labelledby="kunden">
-
-<h2 id="kunden">Kundeninformationen</h2>
+<section class="customer-links" aria-label="Weitere Informationen">
 
 <div class="links">
 
@@ -516,7 +498,6 @@ unkompliziert über diese Wege:
 
   <span class="linktext">
     <strong>FRAGEN &amp; ANTWORTEN</strong>
-    <small>Rund um die Beschaffung</small>
   </span>
 
 </a>
@@ -545,7 +526,6 @@ unkompliziert über diese Wege:
 
   <span class="linktext">
     <strong>ARTIKELANFRAGE</strong>
-    <small>So funktioniert Ihre Anfrage</small>
   </span>
 
 </a>
@@ -571,7 +551,6 @@ unkompliziert über diese Wege:
 
   <span class="linktext">
     <strong>MESSANLEITUNG</strong>
-    <small>So nehmen Sie richtig Maß</small>
   </span>
 
 </a>
