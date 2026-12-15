@@ -7,14 +7,19 @@
 
 <title>Robert Gaus – Direkter Kontakt | Beschaffungsagentur</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Russo+One&display=swap" rel="stylesheet">
 
 <style>
 :root {
   --bg: #e9e2da;
   --ink: #4e3713;
-  --pill: #8c7a60;
-  --line: #b6aa98;
+  --accent: #746044;
+  --muted: #746249;
+  --surface: #f5f0e9;
+  --line: #c5b9a7;
+  --website: #ded4c5;
 }
 
 * {
@@ -32,26 +37,55 @@ body {
   color: var(--ink);
   font-family: Roboto, Arial, sans-serif;
   font-size: 14px;
-  line-height: 1.48;
+  line-height: 1.55;
 }
 
 main {
-  max-width: 720px;
+  max-width: 520px;
   margin: auto;
-  padding: 0 14px 28px;
+  padding: 18px 14px 28px;
   background-image: url('/map-original.png');
   background-repeat: no-repeat;
   background-position: center top;
   background-size: 100% auto;
 }
 
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.icon {
+  display: block;
+  width: 23px;
+  height: 23px;
+  flex: none;
+  color: var(--accent);
+}
+
+/* Persönliche Visitenkarte */
+
+.profile-card {
+  background: rgba(245, 240, 233, .94);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 22px 18px 18px;
+  box-shadow: 0 5px 22px rgba(78, 55, 19, .05);
+}
+
 .hero {
   text-align: center;
-  padding: 14px 0 0;
+  padding: 0 0 22px;
 }
 
 .logo {
-  width: clamp(135px, 39vw, 220px);
+  width: clamp(135px, 38vw, 180px);
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
@@ -59,7 +93,7 @@ main {
   align-items: center;
   justify-content: center;
   background: #fffcf7;
-  margin: 0 auto 20px;
+  margin: 0 auto 18px;
 }
 
 .logo img {
@@ -70,215 +104,351 @@ main {
   display: block;
 }
 
-h1, h2 {
-  font-family: 'Russo One', Arial, sans-serif;
-  font-weight: 400;
-  line-height: 1.35;
-}
-
 h1 {
-  font-family: 'Russo One', 'Arial Black', Arial, sans-serif;
-  font-size: clamp(25px, 7.7vw, 38px);
-  line-height: 1.15;
-  margin: 0 0 8px;
-  letter-spacing: 0.15px;
-}
-
-h2 {
-  font-size: 17px;
-  text-align: center;
-  margin: 18px 0 12px;
-}
-
-#kontakt {
-  font-family: 'Russo One', 'Arial Black', Arial, sans-serif;
-  font-size: clamp(17px, 4.7vw, 22px);
-  line-height: 1.3;
-  margin: 0 0 12px;
-}
-
-.center {
-  text-align: center;
-}
-
-.links {
-  display: grid;
-  gap: 14px;
-}
-
-.pill {
-  width: 100%;
-  min-height: 60px;
-  display: grid;
-  grid-template-columns: 42px minmax(0, 1fr) 42px;
-  align-items: center;
-  gap: 4px;
-  background: var(--pill);
-  color: #ffffff;
-  border-radius: 60px;
-  text-align: center;
-  padding: 9px 14px;
-  text-decoration: none;
-}
-
-.pill .icon {
-  width: 42px;
-  height: 42px;
-  justify-self: center;
-  grid-column: 1;
-}
-
-.linktext {
-  grid-column: 2;
-  min-width: 0;
-  display: block;
-}
-
-.pill strong {
-  display: block;
-  font-size: 16px;
-  font-weight: 700;
+  font-family: 'Russo One', Arial, sans-serif;
+  font-size: clamp(25px, 7vw, 34px);
+  font-weight: 400;
   line-height: 1.2;
+  letter-spacing: .3px;
+  margin: 0;
 }
 
-.pill:active {
-  filter: brightness(0.93);
+.section-label {
+  font-family: Roboto, Arial, sans-serif;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  line-height: 1.4;
+  margin: 0 0 10px;
 }
 
-.pill:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 3px;
+/* Direkter Kontakt */
+
+.contact {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
 }
 
-.customer-links .pill {
-  min-height: 67px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+.contact-links {
+  display: grid;
 }
 
-.rule {
-  height: 1px;
-  border: 0;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--line),
-    transparent
-  );
-  margin: 28px 0;
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 65px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(197, 185, 167, .65);
 }
 
-.arrow {
+.contact-link:last-child {
+  border-bottom: 0;
+}
+
+.icon-box {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  margin: 12px 0 16px;
-  color: var(--ink);
+  background: var(--bg);
+  border-radius: 11px;
 }
 
-.arrow::before,
-.arrow::after {
-  content: '';
-  width: 35px;
-  height: 1px;
-  background: var(--line);
+.icon-box .icon {
+  width: 25px;
+  height: 25px;
 }
 
-.arrow svg {
-  display: block;
+.link-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.link-arrow {
   width: 17px;
+  height: 17px;
+  color: var(--muted);
+}
+
+/* Kontakt speichern */
+
+.save-contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 12px;
+  margin-top: 15px;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 11px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.save-contact .icon {
+  color: #ffffff;
+  width: 21px;
+  height: 21px;
+}
+
+/* Kundenservice */
+
+.service-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin-top: 14px;
+  padding: 16px 18px 5px;
+}
+
+.service-links {
+  display: grid;
+}
+
+.service-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 54px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(197, 185, 167, .65);
+}
+
+.service-link:last-child {
+  border-bottom: 0;
+}
+
+.service-link .link-text {
+  font-size: 14px;
+}
+
+.service-link .link-arrow {
+  width: 16px;
+  height: 16px;
+}
+
+/* Webseite */
+
+.website-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 58px;
+  padding: 14px 18px;
+  margin-top: 14px;
+  background: var(--website);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+
+.website-link .link-text {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.website-link .icon {
+  width: 23px;
+  height: 23px;
+}
+
+.website-link .link-arrow {
+  width: 18px;
   height: 18px;
-  flex: none;
 }
 
 /* Geschäftsbedingungen */
 
 .legal {
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
   font-size: 12px;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
-.legal h2 {
+.legal summary {
   display: flex;
   align-items: center;
-  gap: 7px;
-  text-align: left;
-  font-size: 13px;
-  margin: 0 0 10px;
-  overflow-wrap: anywhere;
+  gap: 10px;
+  min-height: 48px;
+  padding: 14px 3px;
+  cursor: pointer;
+  list-style: none;
 }
 
-.legal-icon {
-  width: 18px;
-  height: 18px;
-  flex: 0 0 18px;
-  display: block;
+.legal summary::-webkit-details-marker {
+  display: none;
 }
 
-.legal h2 span {
+.legal summary span {
+  flex: 1;
   min-width: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .4px;
 }
 
-.legal p {
+.legal summary .icon {
+  width: 19px;
+  height: 19px;
+}
+
+.legal-chevron {
+  transition: transform .2s ease;
+}
+
+.legal[open] .legal-chevron {
+  transform: rotate(180deg);
+}
+
+.legal-content {
+  padding: 5px 3px 0;
+}
+
+.legal-content p {
   margin: 0 0 14px;
 }
 
-.legal p:last-child {
+.legal-content p:last-child {
   margin-bottom: 0;
+}
+
+/* Interaktion */
+
+.contact-link,
+.service-link,
+.save-contact,
+.website-link {
+  transition:
+    background-color .18s ease,
+    color .18s ease;
+}
+
+@media (hover: hover) {
+
+  .contact-link:hover,
+  .service-link:hover {
+    background: rgba(222, 212, 197, .35);
+    border-radius: 7px;
+  }
+
+  .save-contact:hover {
+    background: #645136;
+  }
+
+  .website-link:hover {
+    background: #d3c5b3;
+  }
+
+}
+
+.contact-link:active,
+.service-link:active {
+  background: rgba(222, 212, 197, .55);
+}
+
+.save-contact:active {
+  background: #645136;
+}
+
+.website-link:active {
+  background: #d3c5b3;
 }
 
 /* Kleine Smartphones */
 
 @media (max-width: 370px) {
-  .pill {
-    grid-template-columns: 35px minmax(0, 1fr) 35px;
-    padding-left: 9px;
-    padding-right: 9px;
+
+  main {
+    padding: 12px 10px 22px;
   }
 
-  .pill .icon {
-    width: 36px;
-    height: 36px;
+  .profile-card {
+    padding: 18px 14px 14px;
   }
 
-  .pill strong {
+  .service-card {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .link-text {
     font-size: 14px;
   }
+
+  .contact-link {
+    gap: 10px;
+  }
+
+  .section-label {
+    font-size: 9px;
+  }
+
+  .legal summary span {
+    font-size: 10px;
+  }
+
 }
 
 /* Tablets und Computer */
 
 @media (min-width: 650px) {
-  body {
+
+  main {
+    padding-top: 30px;
+    padding-bottom: 40px;
+  }
+
+  .profile-card {
+    padding: 28px 24px 24px;
+  }
+
+  .service-card {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .contact-link {
+    min-height: 70px;
+  }
+
+  .link-text {
     font-size: 16px;
   }
 
-  main {
-    padding: 0 24px 36px;
+  .save-contact {
+    min-height: 52px;
   }
 
-  h2 {
-    font-size: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
   }
 
-  .pill {
-    min-height: 66px;
-  }
-
-  .pill strong {
-    font-size: 17px;
-  }
-
-  .customer-links .pill {
-    min-height: 72px;
-  }
 }
 </style>
 </head>
 
 <body>
 <main>
+
+<!-- Persönliche Visitenkarte -->
+
+<div class="profile-card">
 
 <header class="hero">
 
@@ -291,125 +461,197 @@ h2 {
 
 </header>
 
-<section class="center" aria-labelledby="kontakt">
+<!-- Direkter Kontakt -->
 
-<h2 id="kontakt">Direkter Kontakt</h2>
+<section class="contact"
+         aria-labelledby="kontakt">
 
-<div class="arrow" aria-hidden="true">
+<h2 class="section-label" id="kontakt">
+  DIREKTER KONTAKT
+</h2>
 
-  <svg viewBox="0 0 24 26" fill="currentColor">
+<div class="contact-links">
 
-    <rect x="7" y="1" width="10"
-          height="2.5" rx="1.25"/>
+<!-- WhatsApp -->
 
-    <rect x="7" y="5" width="10"
-          height="2.5" rx="1.25"/>
-
-    <path d="M8.5 9h7a1.5 1.5 0 0 1 1.5
-    1.5V13h3.1a2.4 2.4 0 0 1 1.7 4.1
-    l-8.1 8a2.4 2.4 0 0 1-3.4 0l-8.1-8
-    A2.4 2.4 0 0 1 3.9 13H7v-2.5
-    A1.5 1.5 0 0 1 8.5 9Z"/>
-
-  </svg>
-
-</div>
-
-<div class="links">
-
-<a class="pill"
+<a class="contact-link"
    href="https://wa.me/4915214419224">
 
-  <svg class="icon"
+  <span class="icon-box">
+
+    <svg class="icon"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.5"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+      <path d="M12 2.7a9.3 9.3 0 0 0-8 14
+      l-1.6 4.7 4.8-1.5A9.3 9.3 0 1 0 12 2.7Z"/>
+
+      <path d="M8.2 7.1c-.6-.2-1.4.4-1.5 1.2
+      -.3 2 1.2 4.2 3.2 6 1.8 1.6 4.1 2.7
+      5.8 2.1.7-.2 1.3-.9 1.3-1.6
+      l-2.8-1.5-1.3 1.1a10 10 0 0 1-3.7-3.7
+      l1.1-1.2-1.4-2.4Z"/>
+
+    </svg>
+
+  </span>
+
+  <span class="link-text">WhatsApp</span>
+
+  <svg class="icon link-arrow"
        viewBox="0 0 24 24"
        fill="none"
        stroke="currentColor"
-       stroke-width="1.5"
+       stroke-width="1.6"
        stroke-linecap="round"
        stroke-linejoin="round"
        aria-hidden="true">
 
-    <path d="M12 2.7a9.3 9.3 0 0 0-8 14
-    l-1.6 4.7 4.8-1.5A9.3 9.3 0 1 0 12 2.7Z"/>
-
-    <path d="M8.2 7.1c-.6-.2-1.4.4-1.5 1.2
-    -.3 2 1.2 4.2 3.2 6 1.8 1.6 4.1 2.7
-    5.8 2.1.7-.2 1.3-.9 1.3-1.6
-    l-2.8-1.5-1.3 1.1a10 10 0 0 1-3.7-3.7
-    l1.1-1.2-1.4-2.4Z"/>
+    <path d="M7 17 17 7M7 7h10v10"/>
 
   </svg>
 
-  <span class="linktext">
-    <strong>WHATSAPP</strong>
-  </span>
-
 </a>
 
-<a class="pill"
+<!-- Telegram -->
+
+<a class="contact-link"
    href="https://t.me/robertgaus">
 
-  <svg class="icon"
+  <span class="icon-box">
+
+    <svg class="icon"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.5"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+      <path d="M2.5 10.2 21 3.6l-4.1 17
+      -5.8-4.5-3 3 .6-5.7-6.2-3.2Z"/>
+
+      <path d="m8.7 13.4 8.6-6.2-6.2 8.9"/>
+
+    </svg>
+
+  </span>
+
+  <span class="link-text">Telegram</span>
+
+  <svg class="icon link-arrow"
        viewBox="0 0 24 24"
        fill="none"
        stroke="currentColor"
-       stroke-width="1.5"
+       stroke-width="1.6"
        stroke-linecap="round"
        stroke-linejoin="round"
        aria-hidden="true">
 
-    <path d="M2.5 10.2 21 3.6l-4.1 17
-    -5.8-4.5-3 3 .6-5.7-6.2-3.2Z"/>
-
-    <path d="m8.7 13.4 8.6-6.2-6.2 8.9"/>
+    <path d="M7 17 17 7M7 7h10v10"/>
 
   </svg>
-
-  <span class="linktext">
-    <strong>TELEGRAM</strong>
-  </span>
 
 </a>
 
-<a class="pill"
+<!-- Facebook Messenger -->
+
+<a class="contact-link"
    href="https://messenger.com/t/robert.rg.gaus">
 
-  <svg class="icon"
+  <span class="icon-box">
+
+    <svg class="icon"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.5"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+      <path d="M12 2.7c5.4 0 9.5 3.9
+      9.5 9.1s-4.1 9.1-9.5 9.1
+      c-1.2 0-2.4-.2-3.5-.6
+      l-4.1 1.5.2-4.2A8.8 8.8 0 0 1
+      2.5 11.8C2.5 6.6 6.6 2.7 12 2.7Z"/>
+
+      <path d="m6.8 14.4 4.2-5 3.2 2.4
+      3-2.2-4.2 5-3.2-2.4-3 2.2Z"/>
+
+    </svg>
+
+  </span>
+
+  <span class="link-text">Facebook Messenger</span>
+
+  <svg class="icon link-arrow"
        viewBox="0 0 24 24"
        fill="none"
        stroke="currentColor"
-       stroke-width="1.5"
+       stroke-width="1.6"
        stroke-linecap="round"
        stroke-linejoin="round"
        aria-hidden="true">
 
-    <path d="M12 2.7c5.4 0 9.5 3.9
-    9.5 9.1s-4.1 9.1-9.5 9.1
-    c-1.2 0-2.4-.2-3.5-.6
-    l-4.1 1.5.2-4.2A8.8 8.8 0 0 1
-    2.5 11.8C2.5 6.6 6.6 2.7 12 2.7Z"/>
-
-    <path d="m6.8 14.4 4.2-5 3.2 2.4
-    3-2.2-4.2 5-3.2-2.4-3 2.2Z"/>
+    <path d="M7 17 17 7M7 7h10v10"/>
 
   </svg>
-
-  <span class="linktext">
-    <strong>FACEBOOK MESSENGER</strong>
-  </span>
 
 </a>
 
 </div>
+
+<!-- Kontakt speichern -->
+
+<a class="save-contact"
+   download="Robert-Gaus.vcf"
+   href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3AGaus%3BRobert%3B%3B%3B%0D%0AFN%3ARobert%20Gaus%0D%0AORG%3ABAROGA%0D%0ATEL%3BTYPE%3DCELL%3A%2B4915214419224%0D%0AURL%3Ahttps%3A%2F%2Fwww.baroga.org%0D%0AEND%3AVCARD%0D%0A">
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <circle cx="9" cy="7" r="3"/>
+
+    <path d="M3 20v-2a6 6 0 0 1 12 0v2H3
+    M19 8v8m-4-4h8"/>
+
+  </svg>
+
+  <span>Kontakt speichern</span>
+
+</a>
+
 </section>
 
-<hr class="rule">
+</div>
 
-<section class="customer-links" aria-label="Weitere Informationen">
+<!-- Kundenservice -->
 
-<div class="links">
+<section class="service-card"
+         aria-labelledby="service">
 
-<a class="pill" href="/qa.html">
+<h2 class="section-label" id="service">
+  KUNDENSERVICE
+</h2>
+
+<div class="service-links">
+
+<!-- Fragen und Antworten -->
+
+<a class="service-link" href="/qa.html">
 
   <svg class="icon"
        viewBox="0 0 24 24"
@@ -428,13 +670,28 @@ h2 {
 
   </svg>
 
-  <span class="linktext">
-    <strong>FRAGEN &amp; ANTWORTEN</strong>
+  <span class="link-text">
+    Fragen &amp; Antworten
   </span>
+
+  <svg class="icon link-arrow"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="m9 6 6 6-6 6"/>
+
+  </svg>
 
 </a>
 
-<a class="pill" href="/faq.html">
+<!-- Artikelanfrage -->
+
+<a class="service-link" href="/faq.html">
 
   <svg class="icon"
        viewBox="0 0 24 24"
@@ -449,20 +706,35 @@ h2 {
           height="18" rx="3"/>
 
     <rect x="9" y="2" width="6"
-          height="4" rx="2" fill="#8c7a60"/>
+          height="4" rx="2"
+          fill="#f5f0e9"/>
 
     <path d="M12 11h4m-4 5h4
     M8 11h.1M8 16h.1"/>
 
   </svg>
 
-  <span class="linktext">
-    <strong>ARTIKELANFRAGE</strong>
-  </span>
+  <span class="link-text">Artikelanfrage</span>
+
+  <svg class="icon link-arrow"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="m9 6 6 6-6 6"/>
+
+  </svg>
 
 </a>
 
-<a class="pill" href="/vermessung.html">
+<!-- Messanleitung -->
+
+<a class="service-link"
+   href="/vermessung.html">
 
   <svg class="icon"
        viewBox="0 0 24 24"
@@ -481,22 +753,33 @@ h2 {
 
   </svg>
 
-  <span class="linktext">
-    <strong>MESSANLEITUNG</strong>
-  </span>
+  <span class="link-text">Messanleitung</span>
+
+  <svg class="icon link-arrow"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="m9 6 6 6-6 6"/>
+
+  </svg>
 
 </a>
 
 </div>
+
 </section>
 
-<hr class="rule">
+<!-- Webseite -->
 
-<section class="legal" aria-labelledby="agb">
+<a class="website-link"
+   href="https://www.baroga.org/">
 
-<h2 id="agb">
-
-  <svg class="legal-icon"
+  <svg class="icon"
        viewBox="0 0 24 24"
        fill="none"
        stroke="currentColor"
@@ -505,22 +788,73 @@ h2 {
        stroke-linejoin="round"
        aria-hidden="true">
 
-    <path d="M7 16v-5a5 5 0 0 1 10 0v5"/>
+    <circle cx="12" cy="12" r="9"/>
 
-    <rect x="4.5" y="16" width="15"
-          height="5" rx="1.5"/>
+    <ellipse cx="12" cy="12"
+             rx="4" ry="9"/>
 
-    <path d="M12 1.5v1.3
-    M4 4.5l.9.9
-    M1 11h1.5
-    M20 4.5l-.9.9
-    M21.5 11H23"/>
+    <path d="M3 12h18"/>
+
+  </svg>
+
+  <span class="link-text">www.baroga.org</span>
+
+  <svg class="icon link-arrow"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M7 17 17 7M7 7h10v10"/>
+
+  </svg>
+
+</a>
+
+<!-- Geschäftsbedingungen -->
+
+<details class="legal">
+
+<summary>
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M14 2H6a2 2 0 0 0-2 2v16
+    a2 2 0 0 0 2 2h12
+    a2 2 0 0 0 2-2V8Z"/>
+
+    <path d="M14 2v6h6M8 13h8M8 17h8"/>
 
   </svg>
 
   <span>GESCHÄFTSBEDINGUNGEN</span>
 
-</h2>
+  <svg class="icon legal-chevron"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="m6 9 6 6 6-6"/>
+
+  </svg>
+
+</summary>
+
+<div class="legal-content">
 
 <p>
 Wir erbringen ausschließlich Dienstleistungen
@@ -571,7 +905,9 @@ erklärt sich der Nutzer mit den vorstehenden
 Bestimmungen einverstanden.
 </p>
 
-</section>
+</div>
+
+</details>
 
 </main>
 </body>
