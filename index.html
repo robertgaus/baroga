@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -13,8 +12,10 @@
 :root {
   --bg: #e9e2da;
   --ink: #4e3713;
-  --pill: #8c7a60;
-  --line: #b6aa98;
+  --accent: #746044;
+  --muted: #746249;
+  --surface: #f5f0e9;
+  --line: #c5b9a7;
 }
 
 * {
@@ -32,23 +33,25 @@ body {
   color: var(--ink);
   font-family: Roboto, Arial, sans-serif;
   font-size: 14px;
-  line-height: 1.48;
+  line-height: 1.55;
 }
 
 main {
   max-width: 720px;
   margin: auto;
-  padding: 0 14px 28px;
+  padding: 0 16px 32px;
   background-image: url('map-original.png');
   background-repeat: no-repeat;
   background-position: center top;
   background-size: 100% auto;
 }
 
+/* Logo und Kopfbereich */
+
 .hero {
   position: relative;
   text-align: center;
-  padding: 14px 0 4px;
+  padding: 16px 0 4px;
   isolation: isolate;
 }
 
@@ -85,9 +88,8 @@ h1 {
 }
 
 h2 {
-  font-size: 17px;
-  text-align: center;
-  margin: 18px 0 12px;
+  font-size: clamp(17px, 4.5vw, 22px);
+  margin: 0 0 8px;
 }
 
 p {
@@ -98,71 +100,41 @@ p {
   text-align: center;
 }
 
-.intro {
-  margin-top: 0;
+a {
+  color: inherit;
 }
 
-.pill {
-  width: 100%;
-  min-height: 60px;
-  display: grid;
-  grid-template-columns: 42px minmax(0, 1fr) 42px;
-  align-items: center;
-  gap: 4px;
-  border: 0;
-  background: var(--pill);
-  color: #ffffff;
-  border-radius: 60px;
-  text-align: center;
-  padding: 9px 14px;
-  text-decoration: none;
-  font: inherit;
-  appearance: none;
-}
-
-.pill .icon {
-  width: 42px;
-  height: 42px;
-  justify-self: center;
-  grid-column: 1;
-}
-
-.linktext {
-  grid-column: 2;
-  min-width: 0;
-  display: block;
-}
-
-.pill:not(:has(.icon)) .linktext {
-  grid-column: 1 / -1;
-}
-
-.pill strong {
-  display: block;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.pill:active {
-  filter: brightness(0.93);
-}
-
-.pill:focus-visible {
+a:focus-visible {
   outline: 2px solid var(--ink);
-  outline-offset: 3px;
+  outline-offset: 4px;
 }
 
-.links {
-  display: grid;
-  gap: 14px;
+.icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex: none;
 }
 
-.customer-links .pill {
-  min-height: 67px;
-  padding-top: 10px;
-  padding-bottom: 10px;
+/* Facebook Gruppe */
+
+.facebook-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin: -8px 0 20px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
+
+.facebook-link .icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Trennlinie */
 
 .rule {
   height: 1px;
@@ -176,39 +148,180 @@ p {
   margin: 28px 0;
 }
 
-.arrow {
+/* Kundenservice */
+
+.service {
+  text-align: center;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Hauptbutton Artikelanfrage */
+
+.service-primary {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 86px;
+  padding: 17px 18px;
+  color: #ffffff;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  text-decoration: none;
+  text-align: left;
+}
+
+.service-primary strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.service-primary small {
+  display: block;
+  color: #f5eee4;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.service-primary .icon {
+  width: 25px;
+  height: 25px;
+}
+
+/* Kleine Service-Karten */
+
+.service-card {
+  min-width: 0;
+  min-height: 115px;
+  padding: 15px 7px 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  background: rgba(245, 240, 233, .77);
+  border-radius: 14px;
+  text-decoration: none;
+}
+
+.service-card .icon {
+  width: 28px;
+  height: 28px;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+.service-card strong {
+  font-size: 13px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.service-card small {
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+/* Kontakt */
+
+.contact {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.contact h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.contact p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.contact-link {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  margin: 12px 0 16px;
-  color: var(--ink);
-  font-size: 20px;
-  line-height: 1;
+  gap: 5px;
+  min-height: 45px;
+  padding: 8px 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 11.5px;
 }
 
-.arrow::before,
-.arrow::after {
-  content: '';
-  width: 35px;
-  height: 1px;
-  background: var(--line);
-}
-
-.arrow svg {
-  display: block;
-  width: 17px;
+.contact-link .icon {
+  width: 18px;
   height: 18px;
-  flex: none;
+  color: var(--accent);
+}
+
+/* Interaktion */
+
+.service-primary,
+.service-card,
+.contact-link {
+  transition:
+    background-color .18s ease,
+    border-color .18s ease;
+}
+
+@media (hover: hover) {
+
+  .service-primary:hover {
+    background: #645136;
+  }
+
+  .service-card:hover,
+  .contact-link:hover {
+    background: #fffcf7;
+    border-color: #9c8b73;
+  }
+
+}
+
+.service-primary:active {
+  background: #645136;
+}
+
+.service-card:active,
+.contact-link:active {
+  background: #f9f5ef;
 }
 
 /* Geschäftsbedingungen */
 
 .legal {
-  font-family: Roboto, Arial, sans-serif;
   font-size: 12px;
   line-height: 1.6;
-  color: var(--ink);
 }
 
 .legal h2 {
@@ -217,7 +330,7 @@ p {
   gap: 7px;
   text-align: left;
   font-size: 13px;
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   overflow-wrap: anywhere;
 }
 
@@ -243,25 +356,33 @@ p {
 /* Kleine Smartphones */
 
 @media (max-width: 370px) {
-  .pill {
-    grid-template-columns: 35px minmax(0, 1fr) 35px;
-    padding-left: 9px;
-    padding-right: 9px;
+
+  main {
+    padding-left: 12px;
+    padding-right: 12px;
   }
 
-  .pill .icon {
-    width: 36px;
-    height: 36px;
+  .contact-links {
+    gap: 5px;
   }
 
-  .pill strong {
-    font-size: 14px;
+  .contact-link {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 11px;
+    min-height: 58px;
   }
+
+  .service-card strong {
+    font-size: 12px;
+  }
+
 }
 
 /* Tablets und Computer */
 
 @media (min-width: 650px) {
+
   body {
     font-size: 16px;
   }
@@ -270,27 +391,66 @@ p {
     padding: 0 24px 36px;
   }
 
-  h2 {
+  .service-grid {
+    gap: 14px;
+  }
+
+  .service-primary {
+    min-height: 96px;
+    padding: 20px 24px;
+  }
+
+  .service-primary strong {
     font-size: 20px;
   }
 
-  .pill {
-    min-height: 66px;
+  .service-primary small,
+  .section-subtitle,
+  .contact p {
+    font-size: 14px;
   }
 
-  .pill strong {
-    font-size: 17px;
+  .service-card {
+    min-height: 132px;
   }
 
-  .customer-links .pill {
-    min-height: 72px;
+  .service-card strong {
+    font-size: 16px;
   }
+
+  .service-card small {
+    font-size: 13px;
+  }
+
+  .contact-link {
+    min-height: 50px;
+    font-size: 14px;
+    gap: 9px;
+  }
+
+  .contact-link .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+
 }
 </style>
 </head>
 
 <body>
 <main>
+
+<!-- Logo und Überschrift -->
 
 <header class="hero">
 
@@ -305,6 +465,8 @@ p {
   </h1>
 
 </header>
+
+<!-- Über BAROGA -->
 
 <section class="center intro" aria-label="Über BAROGA">
 
@@ -331,14 +493,27 @@ außerdem Einblicke in Produkte, die wir
 für Sie organisieren können:
 </p>
 
-<a class="pill"
+<a class="facebook-link"
    href="https://facebook.com/groups/585279626911911/">
-  <span class="linktext">
-    <strong>FACEBOOK GRUPPE</strong>
-  </span>
+
+  Facebook-Gruppe besuchen
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M7 17 17 7M7 7h10v10"/>
+
+  </svg>
+
 </a>
 
-<p style="margin-top:22px">
+<p>
 Wir sind ausschließlich als Beschaffungsdienstleister
 tätig. Ein eigenes Warensortiment führen wir nicht,
 ebenso betreiben wir kein Warenlager und verkaufen
@@ -353,7 +528,117 @@ Sie uns das passende Produkt für Sie beschaffen.
 
 </section>
 
-<section class="center" aria-labelledby="kontakt">
+<hr class="rule">
+
+<!-- Kundenservice -->
+
+<section class="service"
+         aria-labelledby="service-heading">
+
+<h2 id="service-heading">
+  Wie können wir Ihnen helfen?
+</h2>
+
+<p class="section-subtitle">
+  Ihr persönlicher Beschaffungsservice
+</p>
+
+<div class="service-grid">
+
+<!-- Artikelanfrage -->
+
+<a class="service-primary" href="faq.html">
+
+  <span>
+
+    <strong>Artikelanfrage</strong>
+
+    <small>
+      Ihr Wunschprodukt finden lassen
+    </small>
+
+  </span>
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M3 12h17m-7-7 7 7-7 7"/>
+
+  </svg>
+
+</a>
+
+<!-- Fragen und Antworten -->
+
+<a class="service-card" href="qa.html">
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M10 3h10v10l-4-3h-6
+    a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+
+    <path d="M5 10H4a2 2 0 0 0-2 2v9
+    l4-4h5a2 2 0 0 0 2-2v-1"/>
+
+  </svg>
+
+  <strong>Fragen &amp; Antworten</strong>
+
+  <small>Gut zu wissen</small>
+
+</a>
+
+<!-- Messanleitung -->
+
+<a class="service-card" href="vermessung.html">
+
+  <svg class="icon"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <rect x="2" y="11"
+          width="20" height="10" rx="2"/>
+
+    <path d="M2 3v5m20-5v5M2 5h20
+    M6 11v4m4-4v3m4-3v4m4-4v3"/>
+
+  </svg>
+
+  <strong>Messanleitung</strong>
+
+  <small>Richtig Maß nehmen</small>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Direkter Kontakt -->
+
+<section class="contact" aria-labelledby="kontakt">
+
+<h3 id="kontakt">
+  Direkter Kontakt
+</h3>
 
 <p>
 Wenn Sie Fragen haben oder uns schnell
@@ -361,31 +646,11 @@ erreichen möchten, geht das ganz
 unkompliziert über diese Wege:
 </p>
 
-<h2 id="kontakt">Kontakt</h2>
+<div class="contact-links">
 
-<div class="arrow" aria-hidden="true">
+<!-- WhatsApp -->
 
-  <svg viewBox="0 0 24 26" fill="currentColor">
-
-    <rect x="7" y="1" width="10"
-          height="2.5" rx="1.25"/>
-
-    <rect x="7" y="5" width="10"
-          height="2.5" rx="1.25"/>
-
-    <path d="M8.5 9h7a1.5 1.5 0 0 1 1.5
-    1.5V13h3.1a2.4 2.4 0 0 1 1.7 4.1
-    l-8.1 8a2.4 2.4 0 0 1-3.4 0l-8.1-8
-    A2.4 2.4 0 0 1 3.9 13H7v-2.5
-    A1.5 1.5 0 0 1 8.5 9Z"/>
-
-  </svg>
-
-</div>
-
-<div class="links">
-
-<a class="pill"
+<a class="contact-link"
    href="https://wa.me/4915214419224">
 
   <svg class="icon"
@@ -408,13 +673,13 @@ unkompliziert über diese Wege:
 
   </svg>
 
-  <span class="linktext">
-    <strong>WHATSAPP</strong>
-  </span>
+  <span>WhatsApp</span>
 
 </a>
 
-<a class="pill"
+<!-- Telegram -->
+
+<a class="contact-link"
    href="https://t.me/robertgaus">
 
   <svg class="icon"
@@ -433,14 +698,15 @@ unkompliziert über diese Wege:
 
   </svg>
 
-  <span class="linktext">
-    <strong>TELEGRAM</strong>
-  </span>
+  <span>Telegram</span>
 
 </a>
 
-<a class="pill"
-   href="https://messenger.com/t/robert.rg.gaus">
+<!-- Facebook Messenger -->
+
+<a class="contact-link"
+   href="https://messenger.com/t/robert.rg.gaus"
+   aria-label="Facebook Messenger">
 
   <svg class="icon"
        viewBox="0 0 24 24"
@@ -458,107 +724,21 @@ unkompliziert über diese Wege:
     2.5 11.8C2.5 6.6 6.6 2.7 12 2.7Z"/>
 
     <path d="m6.8 14.4 4.2-5 3.2 2.4
-    3-2.2-4.2 5-3.2-2.4-3 2.2Z"/>
+    3-2.2-4.2 5-3.2-2.4-3.2 2.2Z"/>
 
   </svg>
 
-  <span class="linktext">
-    <strong>FACEBOOK MESSENGER</strong>
-  </span>
+  <span>Messenger</span>
 
 </a>
 
 </div>
+
 </section>
 
 <hr class="rule">
 
-<section class="customer-links" aria-label="Weitere Informationen">
-
-<div class="links">
-
-<a class="pill" href="qa.html">
-
-  <svg class="icon"
-       viewBox="0 0 24 24"
-       fill="none"
-       stroke="currentColor"
-       stroke-width="1.5"
-       stroke-linecap="round"
-       stroke-linejoin="round"
-       aria-hidden="true">
-
-    <path d="M10 3h10v10l-4-3h-6
-    a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
-
-    <path d="M5 10H4a2 2 0 0 0-2 2v9
-    l4-4h5a2 2 0 0 0 2-2v-1"/>
-
-  </svg>
-
-  <span class="linktext">
-    <strong>FRAGEN &amp; ANTWORTEN</strong>
-  </span>
-
-</a>
-
-<a class="pill" href="faq.html">
-
-  <svg class="icon"
-       viewBox="0 0 24 24"
-       fill="none"
-       stroke="currentColor"
-       stroke-width="1.5"
-       stroke-linecap="round"
-       stroke-linejoin="round"
-       aria-hidden="true">
-
-    <rect x="5" y="4" width="14"
-          height="18" rx="3"/>
-
-    <rect x="9" y="2" width="6"
-          height="4" rx="2" fill="#8c7a60"/>
-
-    <path d="M12 11h4m-4 5h4
-    M8 11h.1M8 16h.1"/>
-
-  </svg>
-
-  <span class="linktext">
-    <strong>ARTIKELANFRAGE</strong>
-  </span>
-
-</a>
-
-<a class="pill" href="vermessung.html">
-
-  <svg class="icon"
-       viewBox="0 0 24 24"
-       fill="none"
-       stroke="currentColor"
-       stroke-width="1.5"
-       stroke-linecap="round"
-       stroke-linejoin="round"
-       aria-hidden="true">
-
-    <rect x="2" y="11" width="20"
-          height="10" rx="2"/>
-
-    <path d="M2 3v5m20-5v5M2 5h20
-    M6 11v4m4-4v3m4-3v4m4-4v3"/>
-
-  </svg>
-
-  <span class="linktext">
-    <strong>MESSANLEITUNG</strong>
-  </span>
-
-</a>
-
-</div>
-</section>
-
-<hr class="rule">
+<!-- Geschäftsbedingungen -->
 
 <section class="legal" aria-labelledby="agb">
 
@@ -575,8 +755,8 @@ unkompliziert über diese Wege:
 
     <path d="M7 16v-5a5 5 0 0 1 10 0v5"/>
 
-    <rect x="4.5" y="16" width="15"
-          height="5" rx="1.5"/>
+    <rect x="4.5" y="16"
+          width="15" height="5" rx="1.5"/>
 
     <path d="M12 1.5v1.3
     M4 4.5l.9.9
